@@ -30,7 +30,7 @@ so
 $$b(a) = \frac{(k_3 + k_{-2})(k_1 a - k_{-1} a^2)}{k_2 k_3\, a - k_{-2} k_{-3}}, \qquad c(a) = \frac{(k_2 a + k_{-3})(k_1 a - k_{-1} a^2)}{k_2 k_3\, a - k_{-2} k_{-3}}.$$
 </div>
 
-Both are positive exactly for $k_{-2}k_{-3}/(k_2 k_3) < a < k_1/k_{-1}$, i.e. $0.2 < a < 8.5$. The locus of equilibria is the curve $a \mapsto (a, b(a), c(a))$ over that interval, plus the origin. It leaves the origin at $a = 8.5$ and runs off to infinity as $a \to 0.2$.
+Both are positive exactly for $k_{-2}k_{-3}/(k_2 k_3) < a < k_1/k_{-1}$, i.e. $0.2 < a < 8.5$. The locus of equilibria is the curve $a \mapsto (a, b(a), c(a))$ over that interval, plus the isolated equilibrium at the origin. The curve starts on the $c_A$ axis at $(8.5, 0, 0)$, the equilibrium of $A \rightleftharpoons 2A$ on its own, and runs off to infinity as $a \to 0.2$.
 
 The equilibria of a given class are the points where this curve pierces the plane $b + c = T$, that is, the roots of $b(a) + c(a) = T$. Plotting $T(a) = b(a) + c(a)$ against $a$ turns the question "how many equilibria in class $T$?" into "how many times does a horizontal line cut this curve?". The answer is three for $29.8 < T < 30.7$ and one otherwise, a narrow window at these rate constants. At $T = 30$ the three roots are $a = 1$, $1.64$, $3.66$: the outer two are stable, the middle one is a saddle.
 

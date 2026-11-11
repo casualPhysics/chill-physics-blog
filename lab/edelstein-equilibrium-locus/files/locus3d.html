@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Edelstein network: locus of equilibria</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js" charset="utf-8"></script>
+<style>
+  body { margin: 0; font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; color: #222; background: #fff; }
+  #controls { display: flex; align-items: center; gap: 12px; padding: 8px 14px; font-size: 15px; flex-wrap: wrap; }
+  #controls input[type=range] { width: 260px; }
+  #count { font-weight: 600; }
+  #plot { width: 100%; height: 540px; }
+</style>
+</head>
+<body>
+<div id="controls">
+  <label for="T">class &nbsp;<i>b</i> + <i>c</i> = <i>T</i> =&nbsp;<span id="Tval">30.0</span></label>
+  <input type="range" id="T" min="2" max="45" step="0.1" value="30">
+  <span id="count"></span>
+</div>
+<div id="plot"></div>
+<script>
+const k1=8.5, km1=1, k2=1, km2=1, k3=1, km3=0.2;
+const AMAX = 9, BMAX = 60;
+function locus(a){ const P=k1*a-km1*a*a, det=k2*k3*a-km2*km3; return [P*(k3+km2)/det, P*(k2*a+km3)/det]; }
+const N=3000, aLo=0.2+1e-3, aHi=k1/km1;
+const A=[], B=[], C=[], TT=[];
+for(let i=0;i<=N;i++){ const a=aLo+(aHi-aLo)*i/N; const [b,c]=locus(a); if(b<=BMAX){A.push(a);B.push(b);C.push(c);TT.push(b+c);} }
+function roots(T){
+  const out=[];
+  for(let i=1;i<A.length;i++){
+    const f0=TT[i-1]-T, f1=TT[i]-T;
+    if(f0===0||f0*f1<0){
+      let lo=A[i-1], hi=A[i];
+      for(let it=0;it<40;it++){ const m=0.5*(lo+hi); const [b,c]=locus(m); if((b+c-T)*f0>0) lo=m; else hi=m; }
+      const a=0.5*(lo+hi); const [b,c]=locus(a);
+      const stable = (f1-f0) < 0;   // T(a) decreasing through the root: both in-plane eigenvalues negative
+      out.push({a,b,c,stable});
+    }
+  }
+  return out;
+}
+function planeTrace(T){
+  return {type:'mesh3d', x:[0,AMAX,AMAX,0], y:[0,0,T,T], z:[T,T,0,0], i:[0,0], j:[1,2], k:[2,3],
+          color:'#4a90d9', opacity:0.25, name:'class b + c = T', hoverinfo:'skip', showlegend:false};
+}
+function markerTraces(T){
+  const r=roots(T), st=r.filter(p=>p.stable), un=r.filter(p=>!p.stable);
+  const mk=(pts,fill,name,scene)=>{
+    const base={x:pts.map(p=>p.a), name, mode:'markers', showlegend:false,
+      marker:{size: scene?7:12, color: fill?'#1a9c6b':'#fff', line:{color: fill?'#1a9c6b':'#222', width:2}}};
+    if(scene){ return Object.assign(base,{type:'scatter3d', y:pts.map(p=>p.b), z:pts.map(p=>p.c),
+      text:pts.map(p=>`a=${p.a.toFixed(3)}, b=${p.b.toFixed(2)}, c=${p.c.toFixed(2)}<br>${name}`), hoverinfo:'text'}); }
+    return Object.assign(base,{type:'scatter', xaxis:'x2', yaxis:'y2', y:pts.map(()=>T),
+      text:pts.map(p=>`a=${p.a.toFixed(3)}<br>${name}`), hoverinfo:'text'});
+  };
+  return [mk(st,true,'stable',true), mk(un,false,'saddle',true), mk(st,true,'stable',false), mk(un,false,'saddle',false), r.length];
+}
+const T0=30;
+const [m3s,m3u,m2s,m2u,n0]=markerTraces(T0);
+const data=[
+  {type:'scatter3d', mode:'lines', x:A, y:B, z:C, line:{color:'#d9534f', width:6}, name:'locus of equilibria', hoverinfo:'skip'},
+  planeTrace(T0),
+  m3s, m3u,
+  {type:'scatter3d', mode:'markers', x:[0], y:[0], z:[0], marker:{size:5,color:'#222'}, name:'origin', showlegend:false, hoverinfo:'skip'},
+  {type:'scatter', mode:'lines', xaxis:'x2', yaxis:'y2', x:A, y:TT, line:{color:'#d9534f', width:3}, name:'T(a) = b(a) + c(a)', hoverinfo:'skip'},
+  {type:'scatter', mode:'lines', xaxis:'x2', yaxis:'y2', x:[0,AMAX], y:[T0,T0], line:{color:'#4a90d9', width:2, dash:'dash'}, name:'class T', hoverinfo:'skip'},
+  m2s, m2u,
+];
+const layout={
+  margin:{l:10,r:10,t:10,b:40}, showlegend:true, legend:{orientation:'h', y:-0.08},
+  scene:{domain:{x:[0,0.52]}, aspectmode:'cube',
+    xaxis:{title:'c_A', range:[0,AMAX]}, yaxis:{title:'c_B', range:[0,BMAX]}, zaxis:{title:'c_C', range:[0,BMAX]},
+    camera:{eye:{x:-1.7,y:-1.4,z:0.9}}},
+  xaxis2:{domain:[0.6,1], title:'c_A along the locus', range:[0,AMAX]},
+  yaxis2:{anchor:'x2', title:'b + c at that equilibrium', range:[0,50]},
+};
+Plotly.newPlot('plot', data, layout, {responsive:true, displaylogo:false});
+const slider=document.getElementById('T'), Tval=document.getElementById('Tval'), count=document.getElementById('count');
+function describe(n){ return n===1 ? '1 positive equilibrium in this class' : `${n} positive equilibria in this class`; }
+count.textContent=describe(n0);
+slider.addEventListener('input', ()=>{
+  const T=parseFloat(slider.value); Tval.textContent=T.toFixed(1);
+  const [a3s,a3u,a2s,a2u,n]=markerTraces(T);
+  Plotly.restyle('plot', {y:[[0,0,T,T]], z:[[T,T,0,0]]}, [1]);
+  Plotly.restyle('plot', {x:[a3s.x,a3u.x,a2s.x,a2u.x], y:[a3s.y,a3u.y,a2s.y,a2u.y], z:[a3s.z,a3u.z,null,null], text:[a3s.text,a3u.text,a2s.text,a2u.text]}, [2,3,7,8]);
+  Plotly.restyle('plot', {y:[[T,T]]}, [6]);
+  count.textContent=describe(n);
+});
+</script>
+</body>
+</html>

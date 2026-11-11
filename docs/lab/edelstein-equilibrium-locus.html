@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The locus of equilibria of Edelstein&#39;s bistable network &mdash; Casual Physics Enjoyer</title>
+<link rel="stylesheet" href="../style.css?v=957f7cba">
+<script>
+  MathJax = { tex: {inlineMath: [['$','$'], ['\\(','\\)']]}, svg: {fontCache: 'global'} };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="">
+<div class="site">
+  <header class="site-header">
+    <h1 class="site-title"><a href="../index.html">Casual Physics Enjoyer</a></h1>
+    <p class="site-tagline">I try to do science in my house &mdash; also on <a href="https://chillphysicsenjoyer.substack.com/">Substack</a>.</p>
+    <nav class="site-nav">
+      
+      <a href="../popular.html">Popular</a>
+      <a href="../archive.html">Archive</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+
+
+  <main class="content">
+    
+
+<article class="post">
+  <header class="post-header">
+    <h2 class="post-title">The locus of equilibria of Edelstein&#39;s bistable network</h2>
+    <p class="post-meta">
+      <span class="post-date">11 November 2026</span>
+      
+    </p>
+  </header>
+
+  <div class="post-body">
+    <p>Edelstein's network (Edelstein 1970; Feinberg, <em>Foundations of Chemical Reaction Network Theory</em>, network 5.2) is</p>
+<div>
+$$A \;\underset{k_{-1}}{\overset{k_1}{\rightleftharpoons}}\; 2A, \qquad A + B \;\underset{k_{-2}}{\overset{k_2}{\rightleftharpoons}}\; C \;\underset{k_{-3}}{\overset{k_3}{\rightleftharpoons}}\; B$$
+</div>
+
+<p>with Feinberg's rate constants $k_1 = 8.5$, $k_{-1} = k_2 = k_{-2} = k_3 = 1$, $k_{-3} = 0.2$. Under mass action,</p>
+<div>
+$$\begin{aligned}
+\dot a &= k_1 a - k_{-1} a^2 - (k_2 a b - k_{-2} c) \\
+\dot b &= -(k_2 a b - k_{-2} c) + (k_3 c - k_{-3} b) \\
+\dot c &= (k_2 a b - k_{-2} c) - (k_3 c - k_{-3} b)
+\end{aligned}$$
+</div>
+
+<p>Since $\dot b + \dot c = 0$, the quantity $T = b + c$ is conserved, and each stoichiometric compatibility class is a plane $b + c = T$ in concentration space.</p>
+<h2>Computing the locus</h2>
+<p>An equilibrium is a point where all three rates vanish. The three equations are not independent (the last two sum to zero), so the equilibrium set is a curve, not isolated points. Fix $a$. The remaining two conditions are <em>linear</em> in $(b, c)$:</p>
+<div>
+$$\begin{pmatrix} k_2 a & -k_{-2} \\ -k_{-3} & k_3 \end{pmatrix} \begin{pmatrix} b \\ c \end{pmatrix} = \begin{pmatrix} k_1 a - k_{-1} a^2 \\ k_1 a - k_{-1} a^2 \end{pmatrix}$$
+</div>
+
+<p>so</p>
+<div>
+$$b(a) = \frac{(k_3 + k_{-2})(k_1 a - k_{-1} a^2)}{k_2 k_3\, a - k_{-2} k_{-3}}, \qquad c(a) = \frac{(k_2 a + k_{-3})(k_1 a - k_{-1} a^2)}{k_2 k_3\, a - k_{-2} k_{-3}}.$$
+</div>
+
+<p>Both are positive exactly for $k_{-2}k_{-3}/(k_2 k_3) &lt; a &lt; k_1/k_{-1}$, i.e. $0.2 &lt; a &lt; 8.5$. The locus of equilibria is the curve $a \mapsto (a, b(a), c(a))$ over that interval, plus the origin. It leaves the origin at $a = 8.5$ and runs off to infinity as $a \to 0.2$.</p>
+<p>The equilibria of a given class are the points where this curve pierces the plane $b + c = T$, that is, the roots of $b(a) + c(a) = T$. Plotting $T(a) = b(a) + c(a)$ against $a$ turns the question "how many equilibria in class $T$?" into "how many times does a horizontal line cut this curve?". The answer is three for $29.8 &lt; T &lt; 30.7$ and one otherwise, a narrow window at these rate constants. At $T = 30$ the three roots are $a = 1$, $1.64$, $3.66$: the outer two are stable, the middle one is a saddle.</p>
+<h2>Interactive</h2>
+<p>Drag the slider to move the plane $b + c = T$ through the locus. Filled dots are stable equilibria, hollow dots are saddles.</p>
+<iframe src="edelstein-equilibrium-locus/locus3d.html" style="width:100%;height:620px;border:1px solid #ddd;border-radius:6px;" loading="lazy" title="Interactive locus of equilibria"></iframe>
+
+<p><a href="edelstein-equilibrium-locus/locus3d.html">Open the interactive figure full-screen</a>.</p>
+
+<h2>Static versions</h2>
+<figure><img src="edelstein-equilibrium-locus/edelstein-locus.png" alt="Locus of equilibria, 3D and folded onto T(a)"><figcaption>Left: the locus and the plane $b + c = 30$. Right: $T(a)$ along the locus; the dashed line is the class $T = 30$.</figcaption></figure>
+
+<figure><img src="edelstein-equilibrium-locus/edelstein-switch.png" alt="Bistable switch: steady-state A against k1"><figcaption>The same network as a switch: steady-state $[A]$ against the autocatalysis rate $k_1$ at $T = 30$. Bistable only for $8.37 < k_1 < 8.55$.</figcaption></figure>
+
+<p><em>Page, figures and code generated with Claude Code; equilibria and eigenvalues checked numerically against Feinberg's values.</em></p>
+
+    
+    <h2 id="code">The code</h2>
+    <p><code>edelstein_locus.py</code> &mdash; <a href="edelstein-equilibrium-locus/edelstein_locus.py">download</a>. 82 lines.</p>
+    <pre class="code-listing"><code>&quot;&quot;&quot;Locus of equilibria of Edelstein&#x27;s network, for &#x27;On Chemical Networks&#x27; (Feinberg Fig. 5.3 redrawn to scale).
+A &lt;-&gt; 2A (k1 = 8.5, k-1 = 1), A + B &lt;-&gt; C &lt;-&gt; B (k2 = k-2 = k3 = 1, k-3 = 0.2).
+Setting all three rates to zero and solving the two linear equations for (b, c) at fixed a gives the
+curve a -&gt; (a, b(a), c(a)); it is real and positive for 0.2 &lt; a &lt; 8.5. Compatibility classes are the
+planes b + c = T; the equilibria of a class are the points where the curve pierces the plane.
+Left: the curve and the plane T = 30 in 3D. Right: T(a) = b(a) + c(a), so the class T = 30 cuts it three times.
+Writes edelstein-locus.png.&quot;&quot;&quot;
+import os
+import numpy as np
+import matplotlib.pyplot as plt
+from mpl_toolkits.mplot3d.art3d import Poly3DCollection
+from diagram_style import sketch, PALETTE
+
+CLEAN = dict(path_effects=[])
+k1, km1, k2, km2, k3, km3 = 8.5, 1.0, 1.0, 1.0, 1.0, 0.2
+T = 30.0
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), &quot;..&quot;)
+
+def locus(a):
+    P = k1 * a - km1 * a * a                  # net autocatalytic production of A
+    det = k2 * k3 * a - km2 * km3
+    return P * (k3 + km2) / det, P * (k2 * a + km3) / det
+
+a = np.linspace(0.33, 8.5, 1200)
+b, c = locus(a)
+Tofa = b + c
+eq_a = np.array([1.0, 1.639, 3.661])          # roots of T(a) = 30 (from edelstein_bistable.py)
+eq_b, eq_c = locus(eq_a)
+STAB = (True, False, True)
+
+def marker(ax, st):
+    return dict(ms=11, mfc=(PALETTE[&quot;work&quot;] if st else &quot;white&quot;),
+                mec=(PALETTE[&quot;work&quot;] if st else PALETTE[&quot;ink&quot;]), mew=2, zorder=20, **CLEAN)
+
+with sketch(scale=0.6, length=100, randomness=2):
+    fig = plt.figure(figsize=(14, 6.2))
+    # ---- left: 3D curve and the plane b + c = T
+    ax = fig.add_subplot(1, 2, 1, projection=&quot;3d&quot;)
+    ax.computed_zorder = False
+    ax.xaxis.pane.fill = ax.yaxis.pane.fill = ax.zaxis.pane.fill = False
+    ax.grid(False)
+    A0, A1, BC = 0.0, 9.0, 45.0
+    quad = [(A0, 0, T), (A1, 0, T), (A1, T, 0), (A0, T, 0)]
+    ax.add_collection3d(Poly3DCollection([quad], facecolor=PALETTE[&quot;cold&quot;], alpha=0.18,
+                                         edgecolor=PALETTE[&quot;cold&quot;], lw=1.5))
+    ax.text(A1 * 0.55, 1.0, T + 2.5, &quot;class  $c_B + c_C = 30$&quot;, color=PALETTE[&quot;cold&quot;], fontsize=12)
+    keep = b &lt;= BC
+    ax.plot(a[keep], b[keep], c[keep], color=PALETTE[&quot;hot&quot;], lw=3, zorder=10, **CLEAN)
+    ax.text(0.6, 40, 20, &quot;locus of\nequilibria&quot;, color=PALETTE[&quot;hot&quot;], fontsize=13, zorder=12)
+    for x, y, z, st in zip(eq_a, eq_b, eq_c, STAB):
+        ax.plot([x], [y], [z], &quot;o&quot;, **marker(ax, st))
+    ax.plot([0], [0], [0], &quot;o&quot;, ms=7, color=PALETTE[&quot;ink&quot;], zorder=20, **CLEAN)
+    ax.set_xlim(A0, A1); ax.set_ylim(0, BC); ax.set_zlim(0, BC)
+    ax.set_xlabel(&quot;$c_A$&quot;, fontsize=14); ax.set_ylabel(&quot;$c_B$&quot;, fontsize=14); ax.set_zlabel(&quot;$c_C$&quot;, fontsize=14)
+    ax.view_init(elev=22, azim=-128)
+    # ---- right: fold the curve onto the conserved quantity
+    ax2 = fig.add_subplot(1, 2, 2)
+    ax2.plot(a, Tofa, color=PALETTE[&quot;hot&quot;], lw=3, **CLEAN)
+    ax2.axhline(T, color=PALETTE[&quot;cold&quot;], lw=2, ls=&quot;--&quot;, **CLEAN)
+    ax2.text(5.0, T + 1.3, &quot;class  $c_B + c_C = T = 30$&quot;, color=PALETTE[&quot;cold&quot;], fontsize=12)
+    for x, st in zip(eq_a, STAB):
+        ax2.plot([x], [T], &quot;o&quot;, **marker(ax2, st))
+    ax2.text(0.45, 44, &quot;$T(a) = b(a) + c(a)$\nalong the locus&quot;, color=PALETTE[&quot;hot&quot;], fontsize=12)
+    ax2.text(2.1, 23.5, &quot;three crossings\n= three equilibria&quot;, fontsize=11, color=&quot;0.35&quot;)
+    ax2.annotate(&quot;&quot;, xy=(1.0, 29.3), xytext=(1.9, 25.2), arrowprops=dict(arrowstyle=&quot;-|&gt;&quot;, color=&quot;0.35&quot;, lw=1.4))
+    ax2.annotate(&quot;&quot;, xy=(3.55, 29.3), xytext=(3.2, 25.2), arrowprops=dict(arrowstyle=&quot;-|&gt;&quot;, color=&quot;0.35&quot;, lw=1.4))
+    ax2.set_xlim(0, 9); ax2.set_ylim(0, 50)
+    ax2.set_xlabel(&quot;$c_A$ along the locus&quot;, fontsize=14)
+    ax2.set_ylabel(&quot;$c_B + c_C$ at that equilibrium&quot;, fontsize=14)
+    # inset-style zoom into the fold region
+    axz = ax2.inset_axes([0.52, 0.52, 0.45, 0.4])
+    m = (a &gt; 0.6) &amp; (a &lt; 5.2)
+    axz.plot(a[m], Tofa[m], color=PALETTE[&quot;hot&quot;], lw=2.5, **CLEAN)
+    axz.axhline(T, color=PALETTE[&quot;cold&quot;], lw=1.5, ls=&quot;--&quot;, **CLEAN)
+    for x, st in zip(eq_a, STAB):
+        kw = marker(axz, st); kw[&quot;ms&quot;] = 8; axz.plot([x], [T], &quot;o&quot;, **kw)
+    axz.set_xlim(0.6, 5.2); axz.set_ylim(27, 33)
+    axz.set_title(&quot;zoom&quot;, fontsize=10)
+    fig.tight_layout()
+    fig.savefig(os.path.join(OUT, &quot;edelstein-locus.png&quot;), dpi=170, bbox_inches=&quot;tight&quot;, facecolor=&quot;white&quot;)
+print(&quot;T(a) min/max in fold:&quot;, np.round(Tofa[(a &gt; 0.8) &amp; (a &lt; 5)].min(), 3), np.round(Tofa[(a &gt; 0.8) &amp; (a &lt; 5)].max(), 3))
+</code></pre>
+    
+  </div>
+
+  <p class="post-perma"><a href="../lab.html">&laquo; Back to the lab</a></p>
+</article>
+
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Mirror of <a href="https://chillphysicsenjoyer.substack.com/">chillphysicsenjoyer.substack.com</a>.
+       Built statically, in the spirit of <a href="https://johncarlosbaez.wordpress.com/">Azimuth</a>.</p>
+  </footer>
+</div>
+</body>
+</html>

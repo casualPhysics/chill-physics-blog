@@ -1,0 +1,6 @@
+{
+  "title": "The locus of equilibria of Edelstein's bistable network",
+  "date": "2026-11-11",
+  "summary": "Feinberg's Fig. 5.3 computed rather than sketched: the one-dimensional curve of equilibria of A ⇌ 2A, A + B ⇌ C ⇌ B, and an interactive plane you can slide through it to count equilibria per stoichiometric compatibility class.",
+  "code_file": "edelstein_locus.py"
+}

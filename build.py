@@ -504,6 +504,17 @@ def main():
         root="",
     ))
 
+    # every post by date, newest first, grouped by year
+    (SITE / "chronological.html").write_text(
+        env.get_template("chronological.html").render(
+            years=by_year_sorted,
+            total=len(posts),
+            nav_years=by_year_sorted,
+            css_version=css_version,
+            active_slug=None,
+            root="",
+        ))
+
     # about
     about_tpl = env.get_template("about.html")
     (SITE / "about.html").write_text(about_tpl.render(

@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}Chronological &mdash; Casual Physics Enjoyer{% endblock %}
+{% block mathjax %}{% endblock %}
+{% block content %}
+
+<h2 class="page-title">Chronological</h2>
+<p class="page-blurb">All {{ total }} posts, newest first.</p>
+
+<nav class="popular-toc">
+  {% for year, posts in years %}<a href="#y{{ year }}">{{ year }}</a>{% if not loop.last %} &middot; {% endif %}{% endfor %}
+</nav>
+
+{% for year, posts in years %}
+<section class="archive-year" id="y{{ year }}">
+  <h3 class="archive-year-title">{{ year }} <span class="year-count">{{ posts|length }}</span></h3>
+  <ul class="archive-list">
+    {% for post in posts %}
+    <li>
+      <span class="archive-date">{{ post.date_short }}</span>
+      <a href="{{ post.canonical_url }}">{{ post.title }}</a>
+      {% if post.subtitle %}<span class="archive-subtitle"> &mdash; {{ post.subtitle }}</span>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+
+{% endblock %}

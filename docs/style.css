@@ -725,3 +725,16 @@ body.archive-page .site { --max: 1100px; max-width: 1180px; }
   .archive-columns { grid-template-columns: 1fr; }
   .archive-col + .archive-col { margin-top: 3rem; }
 }
+
+/* ---------- chronological page ---------- */
+
+/* hanging indent: wrapped titles/subtitles stay clear of the date column */
+.chrono-list li {
+  padding-left: 4.75rem;
+  text-indent: -4.75rem;
+}
+.chrono-list .archive-date { text-indent: 0; }
+@media (max-width: 600px) {
+  .chrono-list li { padding-left: 0; text-indent: 0; margin: 0.7rem 0; }
+  .chrono-list .archive-date { display: block; width: auto; }
+}

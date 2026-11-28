@@ -13,7 +13,7 @@
 {% for year, posts in years %}
 <section class="archive-year" id="y{{ year }}">
   <h3 class="archive-year-title">{{ year }} <span class="year-count">{{ posts|length }}</span></h3>
-  <ul class="archive-list">
+  <ul class="archive-list chrono-list">
     {% for post in posts %}
     <li>
       <span class="archive-date">{{ post.date_short }}</span>

@@ -708,6 +708,14 @@ a:hover {
 /* ---------- archive: two columns ---------- */
 
 body.archive-page .site { --max: 1100px; max-width: 1180px; }
+/* keep the title, nav and footer where they sit on every other page, so the
+   nav doesn't jump sideways when moving to and from the wide archive */
+body.archive-page .site-header,
+body.archive-page .site-footer {
+  width: 100%;
+  max-width: 760px;
+  justify-self: center;
+}
 .archive-columns {
   display: grid;
   grid-template-columns: 1fr 1fr;

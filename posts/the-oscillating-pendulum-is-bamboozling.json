@@ -1,0 +1,415 @@
+{
+  "audience": "everyone",
+  "audience_before_archived": null,
+  "canonical_url": "https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling",
+  "default_comment_sort": null,
+  "editor_v2": false,
+  "exempt_from_archive_paywall": false,
+  "free_unlock_required": false,
+  "id": 228574782,
+  "podcast_art_url": null,
+  "podcast_duration": null,
+  "podcast_preview_upload_id": null,
+  "podcast_upload_id": null,
+  "podcast_url": null,
+  "post_date": "2026-12-09T15:25:53.682Z",
+  "updated_at": "2026-12-09T15:29:50.219Z",
+  "publication_id": 1692033,
+  "search_engine_description": null,
+  "search_engine_title": null,
+  "section_id": null,
+  "should_send_free_preview": false,
+  "show_guest_bios": true,
+  "slug": "the-oscillating-pendulum-is-bamboozling",
+  "social_title": "The Oscillating Pendulum Is Bamboozling",
+  "subtitle": "How mechanical systems continue to surprise me",
+  "teaser_post_eligible": true,
+  "title": "The Oscillating Pendulum Is Bamboozling",
+  "type": "newsletter",
+  "video_upload_id": null,
+  "write_comment_permissions": "everyone",
+  "meter_type": "none",
+  "live_stream_id": null,
+  "is_published": true,
+  "restacks": 1,
+  "reactions": {
+    "\u2764": 13
+  },
+  "top_exclusions": [],
+  "pins": [],
+  "section_pins": [],
+  "has_shareable_clips": false,
+  "previous_post_slug": "chemistry-is-actually-geometry",
+  "next_post_slug": null,
+  "cover_image": "https://substack-post-media.s3.amazonaws.com/public/images/b0b20c3b-3390-4a66-bc43-fdc13acffc41_631x627.png",
+  "cover_image_is_square": true,
+  "cover_image_is_explicit": false,
+  "videoUpload": null,
+  "podcastFields": {
+    "post_id": 228574782,
+    "podcast_episode_number": null,
+    "podcast_season_number": null,
+    "podcast_episode_type": null,
+    "should_syndicate_to_other_feed": null,
+    "syndicate_to_section_id": null,
+    "hide_from_feed": false,
+    "free_podcast_url": null,
+    "free_podcast_duration": null,
+    "preview_contains_ad": false,
+    "was_imported_self_serve_sync": false,
+    "draft_free_podcast_url": null,
+    "draft_free_podcast_duration": null
+  },
+  "podcastUpload": null,
+  "podcastPreviewUpload": null,
+  "voiceover_upload_id": null,
+  "voiceoverUpload": null,
+  "has_voiceover": false,
+  "description": "How mechanical systems continue to surprise me",
+  "body_html": "<p>This is a pendulum made out of my Lego pieces. When I let it go, it swings back and forth, and comes to rest below the pivot. The pendulum eventually ends up hanging downwards in a <em>stable</em> position.</p><div class=\"native-video-embed\" data-component-name=\"VideoPlaceholder\" data-attrs=\"{&quot;mediaUploadId&quot;:&quot;9c7484a1-e1d7-4545-887c-d51a9c761462&quot;,&quot;duration&quot;:7.290998}\"></div><p>But if I try to balance the pendulum from the top, it falls down. In theory, if I got the positioning perfect, I <em>could</em> balance it perfectly in a state of equilibrium at the top. But this equilibrium is unstable, because a small nudge causes the system to immediately fall down to the stable state which hangs below.</p><div class=\"native-video-embed\" data-component-name=\"VideoPlaceholder\" data-attrs=\"{&quot;mediaUploadId&quot;:&quot;3dec1840-75d6-48eb-ae14-552045ce6fbb&quot;,&quot;duration&quot;:7.313991}\"></div><p>But if I make the pivot move with quick, small-amplitude oscillations in the vertical direction, something really weird happens...</p><div class=\"native-video-embed\" data-component-name=\"VideoPlaceholder\" data-attrs=\"{&quot;mediaUploadId&quot;:&quot;1f7c5c03-d849-4eb8-9a0c-ec928941fb5d&quot;,&quot;duration&quot;:8.986009}\"></div><p>When the pivot itself vertically oscillates, the pendulum becomes <strong>stable</strong> in the upright position! When it's nudged from the centre it returns upright, as if a mysterious force pushes it back.</p><p>This stabilisation effect was first observed by Stephenson in 1908 (Stephenson, 1908)<sup>1</sup>, but it was Kapitza who used a procedure of 'averaging' to explain this phenomenon in 1951 (Kapitza, 1951)<sup>2</sup>, which I will explain in the next essay of this series. A simplified version of this averaging procedure made its way into Landau and Lifshitz's text on classical mechanics in 1958 (Landau &amp; Lifshitz, 1958)<sup>3</sup>, as well as Arnold's Russian text on perturbed integrable systems (Arnold, 1974)<sup>4</sup>. The theory of averaging has received more recent geometrical interpretations in the work of Levi (Levi, 1998; Levi, 1999)<sup>5,6</sup>.</p><p>Certain behaviours of dynamical systems can be represented with a '<em>potential</em>', like a particle moving in a bowl. In mechanics, systems reach stable states when they lie at minimum points of this potential. Landau argued that under averaging, fast oscillations cause an additional minima to grow under certain conditions.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!-UE6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71e8470b-575a-44e0-b2b7-9d9e07a34a36_1160x530.gif\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!-UE6!,w_424,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71e8470b-575a-44e0-b2b7-9d9e07a34a36_1160x530.gif 424w, https://substackcdn.com/image/fetch/$s_!-UE6!,w_848,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71e8470b-575a-44e0-b2b7-9d9e07a34a36_1160x530.gif 848w, https://substackcdn.com/image/fetch/$s_!-UE6!,w_1272,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71e8470b-575a-44e0-b2b7-9d9e07a34a36_1160x530.gif 1272w, https://substackcdn.com/image/fetch/$s_!-UE6!,w_1456,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71e8470b-575a-44e0-b2b7-9d9e07a34a36_1160x530.gif 1456w\" sizes=\"auto, 100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!-UE6!,w_1456,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71e8470b-575a-44e0-b2b7-9d9e07a34a36_1160x530.gif\" width=\"728\" height=\"332.62068965517244\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/71e8470b-575a-44e0-b2b7-9d9e07a34a36_1160x530.gif&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:false,&quot;imageSize&quot;:&quot;normal&quot;,&quot;height&quot;:530,&quot;width&quot;:1160,&quot;resizeWidth&quot;:728,&quot;bytes&quot;:null,&quot;alt&quot;:null,&quot;title&quot;:null,&quot;type&quot;:&quot;image/gif&quot;,&quot;href&quot;:null,&quot;belowTheFold&quot;:true,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!-UE6!,w_424,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71e8470b-575a-44e0-b2b7-9d9e07a34a36_1160x530.gif 424w, https://substackcdn.com/image/fetch/$s_!-UE6!,w_848,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71e8470b-575a-44e0-b2b7-9d9e07a34a36_1160x530.gif 848w, https://substackcdn.com/image/fetch/$s_!-UE6!,w_1272,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71e8470b-575a-44e0-b2b7-9d9e07a34a36_1160x530.gif 1272w, https://substackcdn.com/image/fetch/$s_!-UE6!,w_1456,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71e8470b-575a-44e0-b2b7-9d9e07a34a36_1160x530.gif 1456w\" sizes=\"auto, 100vw\" loading=\"lazy\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p>Stability is an important property of any physical system. Understanding where stability arises could help us find more creative ways to keep things in place. And what is particularly counterintuitive about the inverted pendulum is that adding driving <em>enhances</em> the stability of this dynamic system. This is part of a class of phenomena loosely called <em>dynamic stability</em>. In some ways, it's a minor miracle - the universe is telling us that to make something balance, all we really need to do is shake it around really quickly. Weird!</p><p>Similar principles of 'oscillations yielding stability' are at work in the <em>Paul trap</em>. These traps work by applying an oscillating electric field to ions, which holds them in place. The image below is an image of grains suspended by a Paul trap (Wikipedia, \"Quadrupole ion trap\"; Paul, 1990)<sup>7,8</sup>.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!yFzD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d0315fd-0272-4828-b3e1-fd68f11f617a_960x640.png\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!yFzD!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d0315fd-0272-4828-b3e1-fd68f11f617a_960x640.png 424w, https://substackcdn.com/image/fetch/$s_!yFzD!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d0315fd-0272-4828-b3e1-fd68f11f617a_960x640.png 848w, https://substackcdn.com/image/fetch/$s_!yFzD!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d0315fd-0272-4828-b3e1-fd68f11f617a_960x640.png 1272w, https://substackcdn.com/image/fetch/$s_!yFzD!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d0315fd-0272-4828-b3e1-fd68f11f617a_960x640.png 1456w\" sizes=\"auto, 100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!yFzD!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d0315fd-0272-4828-b3e1-fd68f11f617a_960x640.png\" width=\"728\" height=\"485.3333333333333\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/2d0315fd-0272-4828-b3e1-fd68f11f617a_960x640.png&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:false,&quot;imageSize&quot;:&quot;normal&quot;,&quot;height&quot;:640,&quot;width&quot;:960,&quot;resizeWidth&quot;:728,&quot;bytes&quot;:null,&quot;alt&quot;:null,&quot;title&quot;:null,&quot;type&quot;:&quot;image/png&quot;,&quot;href&quot;:null,&quot;belowTheFold&quot;:true,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!yFzD!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d0315fd-0272-4828-b3e1-fd68f11f617a_960x640.png 424w, https://substackcdn.com/image/fetch/$s_!yFzD!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d0315fd-0272-4828-b3e1-fd68f11f617a_960x640.png 848w, https://substackcdn.com/image/fetch/$s_!yFzD!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d0315fd-0272-4828-b3e1-fd68f11f617a_960x640.png 1272w, https://substackcdn.com/image/fetch/$s_!yFzD!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d0315fd-0272-4828-b3e1-fd68f11f617a_960x640.png 1456w\" sizes=\"auto, 100vw\" loading=\"lazy\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a><figcaption class=\"image-caption\"><a href=\"https://commons.wikimedia.org/wiki/File:Paul_quadrupole_trap.jpg\">Paul quadrupole trap</a> by Jan Pavelka, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>, via Wikimedia Commons.*</figcaption></figure></div><p>Mathematics aside, the inverted pendulum is mesmerising to look at. In slow motion, the stabilisation looks even more mysterious:</p><div class=\"native-video-embed\" data-component-name=\"VideoPlaceholder\" data-attrs=\"{&quot;mediaUploadId&quot;:&quot;1760c0d6-62f8-4ff3-83fb-c3c3a19ddb71&quot;,&quot;duration&quot;:15.301995}\"></div><p>The Lego models I built here are partially recreated setups of the <em>LEGO Vertically Driven Pendulum</em> from the University of Stuttgart's Institute for Nonlinear Mechanics (INM Stuttgart, n.d.)<sup>9</sup>. At the bottom, we have a rotating wheel driven by a Lego NXT servo. This is rigged like a piston to drive vertical oscillations onto a pendulum.</p><p>I originally chose to replicate this Lego experiment because it's easy to modify, and I wanted to exhaust the full set of behaviours of the oscillating pendulum.</p><div class=\"native-video-embed\" data-component-name=\"VideoPlaceholder\" data-attrs=\"{&quot;mediaUploadId&quot;:&quot;e985a451-2124-40a5-a8ed-97dbe52edcb8&quot;,&quot;duration&quot;:3.019}\"></div><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!iXH8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b347999-f05b-459b-8d1d-0a188d6c9e4c_819x760.gif\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!iXH8!,w_424,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b347999-f05b-459b-8d1d-0a188d6c9e4c_819x760.gif 424w, https://substackcdn.com/image/fetch/$s_!iXH8!,w_848,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b347999-f05b-459b-8d1d-0a188d6c9e4c_819x760.gif 848w, https://substackcdn.com/image/fetch/$s_!iXH8!,w_1272,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b347999-f05b-459b-8d1d-0a188d6c9e4c_819x760.gif 1272w, https://substackcdn.com/image/fetch/$s_!iXH8!,w_1456,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b347999-f05b-459b-8d1d-0a188d6c9e4c_819x760.gif 1456w\" sizes=\"auto, 100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!iXH8!,w_1456,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b347999-f05b-459b-8d1d-0a188d6c9e4c_819x760.gif\" width=\"728\" height=\"675.5555555555555\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/3b347999-f05b-459b-8d1d-0a188d6c9e4c_819x760.gif&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:false,&quot;imageSize&quot;:&quot;normal&quot;,&quot;height&quot;:760,&quot;width&quot;:819,&quot;resizeWidth&quot;:728,&quot;bytes&quot;:null,&quot;alt&quot;:null,&quot;title&quot;:null,&quot;type&quot;:&quot;image/gif&quot;,&quot;href&quot;:null,&quot;belowTheFold&quot;:true,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!iXH8!,w_424,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b347999-f05b-459b-8d1d-0a188d6c9e4c_819x760.gif 424w, https://substackcdn.com/image/fetch/$s_!iXH8!,w_848,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b347999-f05b-459b-8d1d-0a188d6c9e4c_819x760.gif 848w, https://substackcdn.com/image/fetch/$s_!iXH8!,w_1272,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b347999-f05b-459b-8d1d-0a188d6c9e4c_819x760.gif 1272w, https://substackcdn.com/image/fetch/$s_!iXH8!,w_1456,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b347999-f05b-459b-8d1d-0a188d6c9e4c_819x760.gif 1456w\" sizes=\"auto, 100vw\" loading=\"lazy\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p>After I made this, I looked at how others have analysed the driven pendulum. Inevitably, I found that the oscillating pendulum has other strange behaviours. In simulations, there are 'nodding oscillations' in which the pendulum sways side-to-side in a rhythmic pattern. These have been described by Butikov and Acheson (Acheson, 1995; Butikov, 2002)<sup>10,11</sup>. They found trajectories in which the pendulum 'locks' into an n-periodic limit cycle for certain driving frequencies of the pendulum.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!oJ1B!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e10f1e8-614d-4845-889e-6e19f99f2365_1260x490.gif\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!oJ1B!,w_424,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e10f1e8-614d-4845-889e-6e19f99f2365_1260x490.gif 424w, https://substackcdn.com/image/fetch/$s_!oJ1B!,w_848,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e10f1e8-614d-4845-889e-6e19f99f2365_1260x490.gif 848w, https://substackcdn.com/image/fetch/$s_!oJ1B!,w_1272,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e10f1e8-614d-4845-889e-6e19f99f2365_1260x490.gif 1272w, https://substackcdn.com/image/fetch/$s_!oJ1B!,w_1456,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e10f1e8-614d-4845-889e-6e19f99f2365_1260x490.gif 1456w\" sizes=\"auto, 100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!oJ1B!,w_1456,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e10f1e8-614d-4845-889e-6e19f99f2365_1260x490.gif\" width=\"728\" height=\"283.1111111111111\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/5e10f1e8-614d-4845-889e-6e19f99f2365_1260x490.gif&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:false,&quot;imageSize&quot;:&quot;normal&quot;,&quot;height&quot;:490,&quot;width&quot;:1260,&quot;resizeWidth&quot;:728,&quot;bytes&quot;:null,&quot;alt&quot;:null,&quot;title&quot;:null,&quot;type&quot;:&quot;image/gif&quot;,&quot;href&quot;:null,&quot;belowTheFold&quot;:true,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!oJ1B!,w_424,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e10f1e8-614d-4845-889e-6e19f99f2365_1260x490.gif 424w, https://substackcdn.com/image/fetch/$s_!oJ1B!,w_848,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e10f1e8-614d-4845-889e-6e19f99f2365_1260x490.gif 848w, https://substackcdn.com/image/fetch/$s_!oJ1B!,w_1272,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e10f1e8-614d-4845-889e-6e19f99f2365_1260x490.gif 1272w, https://substackcdn.com/image/fetch/$s_!oJ1B!,w_1456,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e10f1e8-614d-4845-889e-6e19f99f2365_1260x490.gif 1456w\" sizes=\"auto, 100vw\" loading=\"lazy\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p><em>A period-6 limit cycle, representing Fig. 1 of Butikov (2002)<sup>11</sup>, re-simulated with AI from the parameters in the figure's caption</em></p><p>I tried to recreate these nodding oscillations with multiple trials. I had to tune the length and speed of the pivot to recreate the effect below. The noise of the system seems to push the motion out of phase, but qualitative 'nodding' does show up sporadically.</p><div class=\"native-video-embed\" data-component-name=\"VideoPlaceholder\" data-attrs=\"{&quot;mediaUploadId&quot;:&quot;9e973092-22a5-499f-8f5e-bdc12ffd3b85&quot;,&quot;duration&quot;:33.3}\"></div><p>This oscillating pendulum has two parameters that we can change: the length of the pendulum and the frequency of the oscillations. Suppose we started with the same initial conditions upright. If we sweep over these two parameters in an idealised simulation, we find a weird <em>landscape</em> of different regimes. If the pendulum is driven quickly and the length is not too short, we find inverted stability. But as we make the length shorter, the pendulum starts to spin over the top. If we slow down the driving, we find that the system can tumble chaotically.</p><p>This diagram shows where these regimes end up based on what parameters we choose. </p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!46qO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc799794a-bbb2-4e65-91ee-b622aaff5e81_1240x640.gif\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!46qO!,w_424,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc799794a-bbb2-4e65-91ee-b622aaff5e81_1240x640.gif 424w, https://substackcdn.com/image/fetch/$s_!46qO!,w_848,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc799794a-bbb2-4e65-91ee-b622aaff5e81_1240x640.gif 848w, https://substackcdn.com/image/fetch/$s_!46qO!,w_1272,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc799794a-bbb2-4e65-91ee-b622aaff5e81_1240x640.gif 1272w, https://substackcdn.com/image/fetch/$s_!46qO!,w_1456,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc799794a-bbb2-4e65-91ee-b622aaff5e81_1240x640.gif 1456w\" sizes=\"auto, 100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!46qO!,w_1456,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc799794a-bbb2-4e65-91ee-b622aaff5e81_1240x640.gif\" width=\"728\" height=\"375.741935483871\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/c799794a-bbb2-4e65-91ee-b622aaff5e81_1240x640.gif&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:false,&quot;imageSize&quot;:&quot;normal&quot;,&quot;height&quot;:640,&quot;width&quot;:1240,&quot;resizeWidth&quot;:728,&quot;bytes&quot;:null,&quot;alt&quot;:null,&quot;title&quot;:null,&quot;type&quot;:&quot;image/gif&quot;,&quot;href&quot;:null,&quot;belowTheFold&quot;:true,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!46qO!,w_424,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc799794a-bbb2-4e65-91ee-b622aaff5e81_1240x640.gif 424w, https://substackcdn.com/image/fetch/$s_!46qO!,w_848,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc799794a-bbb2-4e65-91ee-b622aaff5e81_1240x640.gif 848w, https://substackcdn.com/image/fetch/$s_!46qO!,w_1272,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc799794a-bbb2-4e65-91ee-b622aaff5e81_1240x640.gif 1272w, https://substackcdn.com/image/fetch/$s_!46qO!,w_1456,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc799794a-bbb2-4e65-91ee-b622aaff5e81_1240x640.gif 1456w\" sizes=\"auto, 100vw\" loading=\"lazy\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p>In physical experiments, the behaviour becomes even more complicated. The Lego pendulum system is prone to noise and vibrations from the motor and the individual parts. In particular, with a longer base, we also have wiggle movement in the <em>y</em> plane. In my lab, these vibrations kick the system into randomly switching between its stable inverted position, nodding oscillations, and tumbling, showing behaviour from several of the regimes above. Indeed, this was one of the main difficulties in setting up the 'upright and stable' demonstration in the beginning.</p><div class=\"native-video-embed\" data-component-name=\"VideoPlaceholder\" data-attrs=\"{&quot;mediaUploadId&quot;:&quot;d9e1dfaf-4150-47e1-85f3-766e10fc3c32&quot;,&quot;duration&quot;:11.285011}\"></div><p>This multi-phase behaviour can also be simulated. If we add noise by way of random kicks, we see flipping between multiple phases.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!6qYF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb97d2ccf-e652-45a2-a77e-7e3486d4a56c_1000x442.gif\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!6qYF!,w_424,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb97d2ccf-e652-45a2-a77e-7e3486d4a56c_1000x442.gif 424w, https://substackcdn.com/image/fetch/$s_!6qYF!,w_848,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb97d2ccf-e652-45a2-a77e-7e3486d4a56c_1000x442.gif 848w, https://substackcdn.com/image/fetch/$s_!6qYF!,w_1272,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb97d2ccf-e652-45a2-a77e-7e3486d4a56c_1000x442.gif 1272w, https://substackcdn.com/image/fetch/$s_!6qYF!,w_1456,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb97d2ccf-e652-45a2-a77e-7e3486d4a56c_1000x442.gif 1456w\" sizes=\"auto, 100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!6qYF!,w_1456,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb97d2ccf-e652-45a2-a77e-7e3486d4a56c_1000x442.gif\" width=\"728\" height=\"321.776\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/b97d2ccf-e652-45a2-a77e-7e3486d4a56c_1000x442.gif&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:false,&quot;imageSize&quot;:&quot;normal&quot;,&quot;height&quot;:442,&quot;width&quot;:1000,&quot;resizeWidth&quot;:728,&quot;bytes&quot;:null,&quot;alt&quot;:null,&quot;title&quot;:null,&quot;type&quot;:&quot;image/gif&quot;,&quot;href&quot;:null,&quot;belowTheFold&quot;:true,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!6qYF!,w_424,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb97d2ccf-e652-45a2-a77e-7e3486d4a56c_1000x442.gif 424w, https://substackcdn.com/image/fetch/$s_!6qYF!,w_848,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb97d2ccf-e652-45a2-a77e-7e3486d4a56c_1000x442.gif 848w, https://substackcdn.com/image/fetch/$s_!6qYF!,w_1272,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb97d2ccf-e652-45a2-a77e-7e3486d4a56c_1000x442.gif 1272w, https://substackcdn.com/image/fetch/$s_!6qYF!,w_1456,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb97d2ccf-e652-45a2-a77e-7e3486d4a56c_1000x442.gif 1456w\" sizes=\"auto, 100vw\" loading=\"lazy\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p>Clearly, classical mechanics is more complex than it first appears. This counterintuitive behaviour should make us question our beliefs about nature, and question things that appear \u2018obvious\u2019. This is why I get so excited about mechanical systems; they are easy to build and allow us to reason about geometry, stability and chaos on the table top. Faraday used to famously test every claim that he read with a reduced physical experiment. It seems possible that classical mechanics experiments should be used more as a cheap vehicle for intuition about more complex phenomena!</p><p>Apart from the pendulum, there are other types of generated stability that come from surprising sources. Earnshaw's theorem (Earnshaw, 1842)<sup>12</sup> says that no configuration of stationary permanent magnets can lie in a <em>stable</em> equilibrium. Usually, this forbids magnetic levitation between the permanent magnets. However, in the Levitron toy, one can get stable levitation between two permanent magnets by applying spin to a magnetised top on a permanent magnetic base. This is called <em>spin stabilised magnetic levitation</em>. I demonstrate this below: </p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!p0Vf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9825cbe6-66c9-4a22-a416-19255b6ef605_360x636.gif\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!p0Vf!,w_424,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9825cbe6-66c9-4a22-a416-19255b6ef605_360x636.gif 424w, https://substackcdn.com/image/fetch/$s_!p0Vf!,w_848,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9825cbe6-66c9-4a22-a416-19255b6ef605_360x636.gif 848w, https://substackcdn.com/image/fetch/$s_!p0Vf!,w_1272,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9825cbe6-66c9-4a22-a416-19255b6ef605_360x636.gif 1272w, https://substackcdn.com/image/fetch/$s_!p0Vf!,w_1456,c_limit,f_webp,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9825cbe6-66c9-4a22-a416-19255b6ef605_360x636.gif 1456w\" sizes=\"auto, 100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!p0Vf!,w_1456,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9825cbe6-66c9-4a22-a416-19255b6ef605_360x636.gif\" width=\"728\" height=\"1286.1333333333334\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/9825cbe6-66c9-4a22-a416-19255b6ef605_360x636.gif&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:false,&quot;imageSize&quot;:&quot;normal&quot;,&quot;height&quot;:636,&quot;width&quot;:360,&quot;resizeWidth&quot;:728,&quot;bytes&quot;:null,&quot;alt&quot;:null,&quot;title&quot;:null,&quot;type&quot;:&quot;image/gif&quot;,&quot;href&quot;:null,&quot;belowTheFold&quot;:true,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!p0Vf!,w_424,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9825cbe6-66c9-4a22-a416-19255b6ef605_360x636.gif 424w, https://substackcdn.com/image/fetch/$s_!p0Vf!,w_848,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9825cbe6-66c9-4a22-a416-19255b6ef605_360x636.gif 848w, https://substackcdn.com/image/fetch/$s_!p0Vf!,w_1272,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9825cbe6-66c9-4a22-a416-19255b6ef605_360x636.gif 1272w, https://substackcdn.com/image/fetch/$s_!p0Vf!,w_1456,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9825cbe6-66c9-4a22-a416-19255b6ef605_360x636.gif 1456w\" sizes=\"auto, 100vw\" loading=\"lazy\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p>Research intimacy with classical mechanics gives us inspiration for theoretical frameworks in biology and chemistry. Concepts in dynamical systems, dynamic stability, low dimensional manifolds, invariants, and forces apply to a host of different problems, provided that we are humble about where analogies can break down. Dynamical systems has famous applications in all aspects of biology, ecology and chemical kinetics.</p><p>Could the physics behind the oscillating pendulum be used to inspire ideas about biological stability under forcing? What if we applied rapidly oscillating electrical fields to electrical signalling pathways we see in the brain? Could the subharmonic resonances in Butikov's work be applied to a theory of synchronisation in yeast? Should we be using more classical mechanical or electromagnetic ideas in embryology and morphogenesis, where forces and deformed matter play a key role?</p><p>Others have gone further and have made looser analogies from more philosophical ideas in physics. For example, Denis Noble\u2019s ideas of causation in biology relativity mimics some ideas Einstein's theory of general relativity (Noble, 2012)<sup>13</sup>. Siggia et al (Rand et al., 2021)<sup>14</sup> have applied the geometry originally stemming from classical mechanics, to catastrophe theory in cell fates. Clearly, familiarity with motifs in classical physics gives us some fuel to attack biology problems.</p><p>In the next few essays, I will explain modern ideas in classical mechanics and apply this to the inverted pendulum. I will start from inertial frames, to the level of differential geometry and coordinate changes, and then touch on chaotic regimes and stability islands. This approach will be mostly geometrical, with a lot of examples. I hope that this is written in a way to inspire the construction of theory in your own field. </p><h2>References</h2><ol><li><p>Stephenson, A. (1908). \"On induced stability.\" <em>Philosophical Magazine</em> <strong>15</strong>(86), 233\u2013236. doi:10.1080/14786440809463763</p></li><li><p>Kapitza, P. L. (1951). \"Dynamic stability of a pendulum when its point of suspension vibrates.\" <em>Zhurnal Eksperimental'noi i Teoreticheskoi Fiziki</em> <strong>21</strong>(5), 588\u2013597. In Russian; English translation in <em>Collected Papers of P. L. Kapitza</em>, vol. 2, ed. D. ter Haar, Pergamon, 1965.</p></li><li><p>Landau, L. D. &amp; Lifshitz, E. M. (1958). <em>Mechanics</em>. Fizmatgiz, Moscow. In Russian; English translation: Pergamon, 1960.</p></li><li><p>Arnold, V. I. (1974). <em>Mathematical Methods of Classical Mechanics</em>. Nauka, Moscow. In Russian; English translation: Springer, 1978.</p></li><li><p>Levi, M. (1998). \"Geometry of Kapitsa's potentials.\" <em>Nonlinearity</em> <strong>11</strong>(5), 1365\u20131368. doi:10.1088/0951-7715/11/5/011</p></li><li><p>Levi, M. (1999). \"Geometry and physics of averaging with applications.\" <em>Physica D</em> <strong>132</strong>(1\u20132), 150\u2013164. doi:10.1016/S0167-2789(99)00022-6</p></li><li><p>Wikipedia (n.d.). \"Quadrupole ion trap.\" https://en.wikipedia.org/wiki/Quadrupole_ion_trap</p></li><li><p>Paul, W. (1990). \"Electromagnetic traps for charged and neutral particles.\" <em>Reviews of Modern Physics</em> <strong>62</strong>(3), 531\u2013540. doi:10.1103/RevModPhys.62.531</p></li><li><p>INM Stuttgart (n.d.). \"The LEGO Vertically Driven Pendulum.\" Institut f\u00fcr Nichtlineare Mechanik, Universit\u00e4t Stuttgart. https://www.inm.uni-stuttgart.de/einzelprojekte/toys/lego_vert_driv_pend</p></li><li><p>Acheson, D. J. (1995). \"Multiple-nodding oscillations of a driven inverted pendulum.\" <em>Proceedings of the Royal Society of London A</em> <strong>448</strong>(1932), 89\u201395. doi:10.1098/rspa.1995.0005</p></li><li><p>Butikov, E. I. (2002). \"Regular and chaotic motions of the parametrically forced pendulum: theory and simulations.\" In <em>Computational Science \u2014 ICCS 2002</em>, Lecture Notes in Computer Science <strong>2331</strong>, 1154\u20131169. Springer. doi:10.1007/3-540-47789-6_122</p></li><li><p>Earnshaw, S. (1842). \"On the nature of the molecular forces which regulate the constitution of the luminiferous ether.\" <em>Transactions of the Cambridge Philosophical Society</em> <strong>7</strong>, 97\u2013112.</p></li><li><p>Noble, D. (2012). \"A theory of biological relativity: no privileged level of causation.\" <em>Interface Focus</em> <strong>2</strong>(1), 55\u201364. doi:10.1098/rsfs.2011.0067</p></li><li><p>Rand, D. A., Raju, A., S\u00e1ez, M., Corson, F. &amp; Siggia, E. D. (2021). \"Geometry of gene regulatory dynamics.\" <em>Proceedings of the National Academy of Sciences</em> <strong>118</strong>(38), e2109729118. doi:10.1073/pnas.2109729118</p></li><li><p>Noether, E. (1918). \"Invariante Variationsprobleme.\" <em>Nachrichten von der Gesellschaft der Wissenschaften zu G\u00f6ttingen, Mathematisch-Physikalische Klasse</em>, 235\u2013257.</p></li></ol>",
+  "has_dynamic_content": false,
+  "truncated_body_text": "This is a pendulum made out of my Lego pieces. When I let it go, it swings back and forth, and comes to rest below the pivot. The pendulum eventually ends up hanging downwards in a stable position.",
+  "wordcount": 1703,
+  "post_preview_limit": null,
+  "language": "en",
+  "postTags": [
+    {
+      "id": "fb29b57b-4b2f-4525-8784-51bd2ac4b5cc",
+      "publication_id": 1692033,
+      "name": "Physics",
+      "slug": "physics",
+      "hidden": false
+    }
+  ],
+  "postCountryBlocks": [],
+  "disable_drop_cap": false,
+  "cover_image_crop": {
+    "gravity": "focal_point",
+    "x": 0.5,
+    "y": 0.36564285365496363,
+    "zoom": null
+  },
+  "headlineTest": null,
+  "coverImagePalette": {
+    "Vibrant": {
+      "rgb": [
+        199,
+        171,
+        42
+      ],
+      "population": 53
+    },
+    "DarkVibrant": {
+      "rgb": [
+        48,
+        156,
+        136
+      ],
+      "population": 2
+    },
+    "LightVibrant": {
+      "rgb": [
+        239,
+        212,
+        201
+      ],
+      "population": 26
+    },
+    "Muted": {
+      "rgb": [
+        138,
+        89,
+        70
+      ],
+      "population": 23
+    },
+    "DarkMuted": {
+      "rgb": [
+        84,
+        84,
+        92
+      ],
+      "population": 2
+    },
+    "LightMuted": {
+      "rgb": [
+        209,
+        213,
+        188
+      ],
+      "population": 10
+    }
+  },
+  "publishedBylines": [
+    {
+      "id": 49747279,
+      "name": "CasualPhysicsEnjoyer",
+      "handle": "casualphysicsenjoyer",
+      "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/b5c89f9b-67e1-4fd6-839c-4c9b91fd115a_2101x2101.png",
+      "bio": "Testing to see if good science can be done at home. All writing reflects my own views. ",
+      "profile_set_up_at": "2022-02-03T23:04:05.601Z",
+      "reader_installed_at": "2023-05-30T08:29:56.462Z",
+      "publicationUsers": [
+        {
+          "id": 1669742,
+          "user_id": 49747279,
+          "publication_id": 1692033,
+          "role": "admin",
+          "public": true,
+          "is_primary": true,
+          "publication": {
+            "id": 1692033,
+            "name": "Casual Physics Enjoyer",
+            "subdomain": "chillphysicsenjoyer",
+            "custom_domain": null,
+            "custom_domain_optional": false,
+            "hero_text": "Testing to see if good science can be done at home. ",
+            "logo_url": null,
+            "author_id": 49747279,
+            "primary_user_id": 49747279,
+            "theme_var_background_pop": "#A33ACB",
+            "created_at": "2023-05-28T15:49:15.589Z",
+            "email_from_name": null,
+            "copyright": "Casual Physics Enjoyer",
+            "founding_plan_name": "Institutional",
+            "community_enabled": true,
+            "invite_only": false,
+            "payments_state": "enabled",
+            "language": null,
+            "explicit": false,
+            "homepage_type": "magaziney",
+            "is_personal_mode": false,
+            "logo_url_wide": null
+          }
+        }
+      ],
+      "is_guest": false,
+      "bestseller_tier": null,
+      "status": {
+        "bestsellerTier": null,
+        "subscriberTier": null,
+        "leaderboard": null,
+        "vip": false,
+        "badge": null,
+        "subscriber": null
+      }
+    }
+  ],
+  "reaction": null,
+  "reaction_count": 13,
+  "comment_count": 3,
+  "child_comment_count": 3,
+  "audio_items": [
+    {
+      "post_id": 228574782,
+      "voice_id": "en-GB-AdaMultilingualNeural",
+      "audio_url": "https://substack-video.s3.amazonaws.com/video_upload/post/228574782/tts/d65be9f2-f857-4fcb-9207-ad182398240e/en-GB-AdaMultilingualNeural.mp3",
+      "type": "tts",
+      "status": "completed"
+    }
+  ],
+  "tts_on_demand": false,
+  "vg_wort_pixel_url": null,
+  "is_geoblocked": false,
+  "sponsorshipEditionBanner": null,
+  "is_editor_preview": false,
+  "hasCashtag": false,
+  "unlockedWithIP": false,
+  "unlockedWithCampaign": false,
+  "themeVariables": {
+    "color_theme_bg_pop": "#e11d48",
+    "background_pop": "#e11d48",
+    "color_theme_bg_web": "#f0fdf4",
+    "cover_bg_color": "#f0fdf4",
+    "cover_bg_color_secondary": "#e2eee5",
+    "background_pop_darken": "#ca1a41",
+    "print_on_pop": "#ffffff",
+    "color_theme_bg_pop_darken": "#ca1a41",
+    "color_theme_print_on_pop": "#ffffff",
+    "color_theme_bg_pop_20": "rgba(225, 29, 72, 0.2)",
+    "color_theme_bg_pop_30": "rgba(225, 29, 72, 0.3)",
+    "print_pop": "#e11d48",
+    "color_theme_accent": "#e11d48",
+    "cover_print_primary": "#363737",
+    "cover_print_secondary": "#757575",
+    "cover_print_tertiary": "#b6b6b6",
+    "cover_border_color": "#e11d48",
+    "home_hero": "feature",
+    "home_posts": "custom",
+    "web_bg_color": "#f0fdf4",
+    "background_contrast_1": "#e2eee5",
+    "background_contrast_2": "#d0dbd3",
+    "background_contrast_3": "#acb6af",
+    "background_contrast_4": "#8a918c",
+    "background_contrast_5": "#4c504d",
+    "color_theme_bg_contrast_1": "#e2eee5",
+    "color_theme_bg_contrast_2": "#d0dbd3",
+    "color_theme_bg_contrast_3": "#acb6af",
+    "color_theme_bg_contrast_4": "#8a918c",
+    "color_theme_bg_contrast_5": "#4c504d",
+    "color_theme_bg_elevated": "#f0fdf4",
+    "color_theme_bg_elevated_secondary": "#e2eee5",
+    "color_theme_bg_elevated_tertiary": "#d0dbd3",
+    "color_theme_detail": "#d8e4dc",
+    "background_contrast_pop": "rgba(225, 29, 72, 0.4)",
+    "color_theme_bg_contrast_pop": "rgba(225, 29, 72, 0.4)",
+    "theme_bg_is_dark": "0",
+    "print_on_web_bg_color": "hsl(138.4615384615385, 19.805720453318965%, 28.90196078431373%)",
+    "print_secondary_on_web_bg_color": "#808683",
+    "background_pop_rgb": "225, 29, 72",
+    "color_theme_bg_pop_rgb": "225, 29, 72",
+    "color_theme_accent_rgb": "225, 29, 72"
+  },
+  "comments": [
+    {
+      "id": 408707825,
+      "body": "The averaging has a tidy consequence. If the drive is faster than the pendulum's own swing the bob cannot follow it, so it feels only the average of a force that keeps changing, and that average has a minimum where the unmoving pendulum had a maximum. That is why the shake has to be quick rather than merely large.",
+      "body_json": {
+        "type": "doc",
+        "attrs": {
+          "schemaVersion": "v1",
+          "title": null
+        },
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The averaging has a tidy consequence. If the drive is faster than the pendulum's own swing the bob cannot follow it, so it feels only the average of a force that keeps changing, and that average has a minimum where the unmoving pendulum had a maximum. That is why the shake has to be quick rather than merely large."
+              }
+            ]
+          }
+        ]
+      },
+      "publication_id": 1692033,
+      "post_id": 228574782,
+      "user_id": 575922308,
+      "ancestor_path": "",
+      "type": "comment",
+      "deleted": false,
+      "date": "2026-12-10T00:09:17.927Z",
+      "edited_at": null,
+      "status": "published",
+      "pinned_by_user_id": null,
+      "restacks": 0,
+      "name": "Plainly Odd",
+      "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/c0baed46-57da-4910-a7f7-e4367b5d1dc6_512x512.png",
+      "handle": "plainlyodd",
+      "reactor_names": [],
+      "reaction": null,
+      "reactions": {
+        "\u2764": 0
+      },
+      "reaction_count": 0,
+      "children": [],
+      "bans": [],
+      "suppressed": false,
+      "user_banned": false,
+      "user_banned_for_comment": false,
+      "user_slug": "plainlyodd",
+      "metadata": {
+        "is_author": false,
+        "membership_state": "free_signup",
+        "eligibleForGift": true,
+        "author_on_other_pub": {
+          "name": "Plainly Odd",
+          "id": 12551031,
+          "base_url": "https://plainlyodd.substack.com"
+        }
+      },
+      "user_bestseller_tier": null,
+      "can_dm": true,
+      "userStatus": {
+        "bestsellerTier": null,
+        "subscriberTier": null,
+        "leaderboard": null,
+        "vip": false,
+        "badge": null,
+        "subscriber": null
+      },
+      "score": 1,
+      "children_count": 0,
+      "reported_by_user": false,
+      "restacked": false
+    },
+    {
+      "id": 408356285,
+      "body": "This is pretty cool, injecting energy/external driving force to create artificial valleys of stability, wild stuff! Looking forward to the next essay",
+      "body_json": {
+        "type": "doc",
+        "attrs": {
+          "schemaVersion": "v1"
+        },
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "This is pretty cool, injecting energy/external driving force to create artificial valleys of stability, wild stuff! Looking forward to the next essay"
+              }
+            ]
+          }
+        ]
+      },
+      "publication_id": 1692033,
+      "post_id": 228574782,
+      "user_id": 78731817,
+      "ancestor_path": "",
+      "type": "comment",
+      "deleted": false,
+      "date": "2026-12-09T16:28:10.340Z",
+      "edited_at": null,
+      "status": "published",
+      "pinned_by_user_id": null,
+      "restacks": 0,
+      "name": "Zee",
+      "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4878b1a2-eeb9-47bf-abdb-c87f047065ee_144x144.png",
+      "handle": "zeeeeeeeeeeeeeee",
+      "reactor_names": [],
+      "reaction": null,
+      "reactions": {
+        "\u2764": 0
+      },
+      "reaction_count": 0,
+      "children": [],
+      "bans": [],
+      "suppressed": false,
+      "user_banned": false,
+      "user_banned_for_comment": false,
+      "user_slug": "zeeeeeeeeeeeeeee",
+      "metadata": {
+        "is_author": false,
+        "membership_state": "free_signup",
+        "eligibleForGift": true,
+        "author_on_other_pub": {
+          "name": "Zee",
+          "id": 9971655,
+          "base_url": "https://zeeeeeeeeeeeeeee.substack.com"
+        }
+      },
+      "user_bestseller_tier": null,
+      "can_dm": true,
+      "userStatus": {
+        "bestsellerTier": null,
+        "subscriberTier": 1,
+        "leaderboard": null,
+        "vip": false,
+        "badge": {
+          "type": "subscriber",
+          "tier": 1,
+          "accent_colors": null
+        },
+        "subscriber": null
+      },
+      "score": 1,
+      "children_count": 0,
+      "reported_by_user": false,
+      "restacked": false
+    }
+  ],
+  "oneOffUnlockOffer": {
+    "eligible": false
+  }
+}

@@ -1,3 +1,4 @@
+how-to-explain-non-inertial-frames
 the-oscillating-pendulum-is-bamboozling
 chemistry-is-actually-geometry
 a-beer-brewers-noise-estimation
